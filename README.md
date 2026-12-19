@@ -1,9 +1,14 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm joshua-bandi</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Bandi Joshua </h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️I'm a passionate learner interested in technology, programming, and creative content.
+I enjoy working on coding projects, presentations, and video content, and I’m always eager to learn new skills.
+
+🌱 Currently learning: Programming & Tech Tools
+🎯 Goal: To build impactful tech solutions and creative projects
+💡 Interests: Coding, Video Editing, Presentations, Tech & Lifestyle Content </em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
